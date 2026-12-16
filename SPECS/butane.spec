@@ -22,7 +22,7 @@ configs for provisioning operating systems that use Ignition.}
 %global godocs          docs README.md
 
 Name:           butane
-Release:        1.2%{?dist}
+Release:        1.3%{?dist}
 Summary:        Butane config transpiler
 
 # Upstream license specification: Apache-2.0
@@ -123,6 +123,9 @@ install -p -m 0644 ./butane-windows-amd64.exe %{buildroot}%{_datadir}/butane-red
 %{_datadir}/butane-redistributable/butane-windows-amd64.exe
 
 %changelog
+* Tue Dec 15 2026 Jason Rodriguez <jrodriguez@ciq.com> - 0.23.0-1.3
+- Rebuild against golang 1.27.4-1 (toolchain CVE; no source change)
+
 * Wed Nov 11 2026 Jason Rodriguez <jrodriguez@ciq.com> - 0.23.0-1.2
 - Rebuild against golang 1.26.7 (toolchain CVE; no source change)
 
